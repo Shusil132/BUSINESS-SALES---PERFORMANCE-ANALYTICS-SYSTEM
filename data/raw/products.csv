@@ -1,0 +1,121 @@
+product_id,product_name,category,sub_category,unit_price,cost_price,stock_quantity,created_at
+1,ProBook Studio #001,Electronics,Laptops,1565.26,1233.1,110,2022-01-10 13:58:49
+2,ApexPhone Standard #002,Electronics,Smartphones,438.71,371.96,444,2022-07-20 10:06:49
+3,SoundMax Standard #003,Electronics,Audio & Headphones,241.89,135.54,121,2022-09-28 14:39:17
+4,FitBand Pro #004,Electronics,Wearables,245.0,175.81,125,2022-06-17 15:49:04
+5,ChefBlend Lite #005,Home & Kitchen,Kitchen Appliances,52.3,31.87,282,2022-06-03 16:38:03
+6,IronSkillet Standard #006,Home & Kitchen,Cookware,134.11,76.67,149,2022-09-17 10:25:54
+7,NordicLamp Essential #007,Home & Kitchen,Home Decor,115.65,50.11,99,2022-08-07 14:45:46
+8,Classic Oxford Pro #008,Fashion,Men's Apparel,101.54,56.93,261,2022-03-13 09:32:30
+9,SilkKurta Pro #009,Fashion,Women's Apparel,151.04,71.76,187,2022-07-31 18:16:27
+10,CloudRunner Essential #010,Fashion,Footwear,110.89,62.81,81,2022-01-06 11:05:57
+11,ErgoChair Standard #011,Office & Stationery,Office Furniture,458.65,280.92,102,2022-12-31 15:28:18
+12,LaserJet Lite #012,Office & Stationery,Printers & Scanners,277.23,226.56,131,2022-03-01 10:17:58
+13,DeskMat 2024 Edition #013,Office & Stationery,Desk Accessories,34.61,13.39,240,2022-12-30 13:42:53
+14,HexDumbbell 2024 Edition #014,Sports & Fitness,Fitness Equipment,36.42,21.47,51,2022-12-20 10:42:54
+15,TrailPack 2024 Edition #015,Sports & Fitness,Outdoor Gear,126.32,82.42,96,2022-12-22 15:09:56
+16,DryFitTee Lite #016,Sports & Fitness,Activewear,30.03,13.78,226,2022-06-03 13:15:30
+17,HydraSerum Essential #017,Beauty & Personal Care,Skincare,15.32,6.51,280,2022-08-17 11:49:42
+18,IonicDryer Plus #018,Beauty & Personal Care,Grooming,54.32,24.48,230,2022-03-22 11:18:30
+19,AeroLap Plus #019,Electronics,Laptops,1737.61,1371.81,412,2022-01-21 12:02:24
+20,PixelWave Lite #020,Electronics,Smartphones,1140.09,891.47,180,2022-12-12 14:26:52
+21,BassPulse 2024 Edition #021,Electronics,Audio & Headphones,276.64,189.47,30,2022-03-25 09:28:11
+22,ChronoWatch Essential #022,Electronics,Wearables,229.15,132.16,134,2022-04-29 16:54:02
+23,BrewMaster Pro #023,Home & Kitchen,Kitchen Appliances,169.65,104.36,100,2022-11-06 14:16:15
+24,NonStick Set Pro #024,Home & Kitchen,Cookware,94.14,53.41,90,2022-12-06 18:43:56
+25,LinenCurtain 2024 Edition #025,Home & Kitchen,Home Decor,22.27,10.67,302,2022-09-30 11:30:31
+26,SlimChino Lite #026,Fashion,Men's Apparel,69.22,41.81,390,2022-04-26 13:40:46
+27,WrapDress 2024 Edition #027,Fashion,Women's Apparel,58.02,29.99,126,2022-01-05 16:40:24
+28,LeatherLoafer 2024 Edition #028,Fashion,Footwear,94.65,61.46,378,2022-06-29 13:50:23
+29,StandingDesk Lite #029,Office & Stationery,Office Furniture,186.6,107.6,203,2022-03-07 18:44:29
+30,InkTank Plus #030,Office & Stationery,Printers & Scanners,372.6,276.66,37,2022-10-24 11:36:51
+31,LaptopStand Essential #031,Office & Stationery,Desk Accessories,21.39,12.11,291,2022-04-14 18:56:05
+32,YogaMat Plus #032,Sports & Fitness,Fitness Equipment,121.16,77.42,291,2022-04-15 18:30:03
+33,CampTent 2024 Edition #033,Sports & Fitness,Outdoor Gear,236.9,128.78,205,2022-04-28 12:26:29
+34,CompressTight Plus #034,Sports & Fitness,Activewear,79.44,36.64,317,2022-03-08 12:39:33
+35,GlowCream 2024 Edition #035,Beauty & Personal Care,Skincare,28.68,12.24,37,2022-11-06 16:45:03
+36,BeardKit Lite #036,Beauty & Personal Care,Grooming,89.21,54.02,343,2022-05-10 09:10:22
+37,ZenStation Lite #037,Electronics,Laptops,1232.65,919.65,355,2022-03-22 10:37:40
+38,NovaX Standard #038,Electronics,Smartphones,1074.83,893.32,192,2022-09-13 09:36:54
+39,QuietBuds Pro #039,Electronics,Audio & Headphones,204.44,108.07,299,2022-04-15 18:03:52
+40,VitalPulse 2024 Edition #040,Electronics,Wearables,71.61,46.06,341,2022-04-23 17:57:39
+41,AirCrisp Pro #041,Home & Kitchen,Kitchen Appliances,367.32,233.47,203,2022-02-10 10:05:40
+42,CopperPan 2024 Edition #042,Home & Kitchen,Cookware,144.17,96.34,236,2022-10-29 12:26:47
+43,CeramicVase Pro #043,Home & Kitchen,Home Decor,41.99,23.11,326,2022-03-03 15:53:56
+44,DenimJacket Plus #044,Fashion,Men's Apparel,85.78,40.12,352,2022-07-10 18:15:11
+45,PleatedSkirt Plus #045,Fashion,Women's Apparel,47.44,22.81,220,2022-09-05 11:25:53
+46,TrailBoot Studio #046,Fashion,Footwear,123.07,73.47,381,2022-02-24 14:33:49
+47,MonitorArm Lite #047,Office & Stationery,Office Furniture,525.0,359.99,246,2022-03-20 18:16:53
+48,DocuScan Standard #048,Office & Stationery,Printers & Scanners,363.84,258.2,28,2022-03-16 12:56:25
+49,MechKey Lite #049,Office & Stationery,Desk Accessories,70.74,29.1,46,2022-06-13 12:21:45
+50,Kettlebell Essential #050,Sports & Fitness,Fitness Equipment,321.41,220.3,240,2022-09-05 15:17:23
+51,ThermoFlask Plus #051,Sports & Fitness,Outdoor Gear,68.46,37.68,202,2022-12-08 12:14:48
+52,RunShorts Plus #052,Sports & Fitness,Activewear,71.2,36.13,421,2022-08-16 13:13:59
+53,SunShield Pro #053,Beauty & Personal Care,Skincare,80.44,33.34,189,2022-05-31 16:44:12
+54,ElectricBrush Pro #054,Beauty & Personal Care,Grooming,49.9,30.2,198,2022-03-23 16:45:59
+55,UltraNote Essential #055,Electronics,Laptops,1177.64,922.89,195,2022-03-05 13:18:40
+56,Pulse5G Plus #056,Electronics,Smartphones,786.12,584.15,312,2022-08-22 10:23:20
+57,EchoStudio Essential #057,Electronics,Audio & Headphones,53.02,29.4,264,2022-06-20 15:09:47
+58,ActiveTrack Essential #058,Electronics,Wearables,341.77,221.19,201,2022-11-09 11:16:40
+59,SteamPro Pro #059,Home & Kitchen,Kitchen Appliances,68.73,40.99,220,2022-03-22 16:18:34
+60,ChefWok Pro #060,Home & Kitchen,Cookware,174.04,93.55,345,2022-10-31 13:19:06
+61,WallArt 2024 Edition #061,Home & Kitchen,Home Decor,72.27,31.31,66,2022-10-13 18:29:27
+62,PoloTee Essential #062,Fashion,Men's Apparel,47.14,28.52,349,2022-03-09 17:47:51
+63,CottonTunic Standard #063,Fashion,Women's Apparel,106.78,58.93,76,2022-03-24 12:01:12
+64,CanvasSneaker Plus #064,Fashion,Footwear,178.94,95.84,309,2022-11-29 13:51:41
+65,MeshTaskChair 2024 Edition #065,Office & Stationery,Office Furniture,517.06,324.46,206,2022-12-27 13:57:59
+66,PrintPro Plus #066,Office & Stationery,Printers & Scanners,188.26,152.93,312,2022-04-27 17:33:04
+67,USBHub 2024 Edition #067,Office & Stationery,Desk Accessories,24.04,12.51,279,2022-10-15 18:53:57
+68,ResistanceKit Plus #068,Sports & Fitness,Fitness Equipment,259.0,183.12,290,2022-09-03 18:41:23
+69,TrekkingPole Standard #069,Sports & Fitness,Outdoor Gear,155.09,99.93,403,2022-09-20 15:58:49
+70,TrainingJacket 2024 Edition #070,Sports & Fitness,Activewear,90.75,38.49,377,2022-07-22 15:22:06
+71,ClayCleanser Plus #071,Beauty & Personal Care,Skincare,54.83,21.2,154,2022-04-30 11:39:12
+72,TravelGroomer Standard #072,Beauty & Personal Care,Grooming,106.43,57.95,115,2022-03-22 17:09:56
+73,WorkMate Lite #073,Electronics,Laptops,939.9,759.28,77,2022-11-12 15:58:43
+74,SmartEdge Standard #074,Electronics,Smartphones,644.08,513.6,345,2022-08-11 10:19:13
+75,SonicAir Pro #075,Electronics,Audio & Headphones,317.81,177.97,320,2022-06-05 11:13:52
+76,SmartRing Essential #076,Electronics,Wearables,166.76,119.26,286,2022-02-12 10:47:53
+77,NutriMix 2024 Edition #077,Home & Kitchen,Kitchen Appliances,110.64,67.79,59,2022-11-17 11:55:41
+78,SteelPot Standard #078,Home & Kitchen,Cookware,186.46,107.52,344,2022-02-13 13:51:14
+79,VelvetCushion Standard #079,Home & Kitchen,Home Decor,33.59,17.95,341,2022-09-03 13:59:17
+80,LinenShirt Lite #080,Fashion,Men's Apparel,122.15,59.53,376,2022-12-15 15:58:43
+81,KnitCardigan Lite #081,Fashion,Women's Apparel,140.9,65.21,245,2022-09-14 13:48:17
+82,StrideSandal Pro #082,Fashion,Footwear,166.22,96.13,443,2022-01-13 09:41:34
+83,CompactDesk 2024 Edition #083,Office & Stationery,Office Furniture,456.03,320.23,112,2022-07-02 13:41:52
+84,OfficeMFP Standard #084,Office & Stationery,Printers & Scanners,399.85,287.23,278,2022-01-03 16:38:34
+85,CableOrganizer Studio #085,Office & Stationery,Desk Accessories,22.38,9.98,192,2022-09-22 10:48:46
+86,SpinBike Standard #086,Sports & Fitness,Fitness Equipment,383.04,237.85,259,2022-08-05 15:27:20
+87,SolarLantern Lite #087,Sports & Fitness,Outdoor Gear,220.65,137.18,309,2022-06-16 13:58:30
+88,SportsBra Studio #088,Sports & Fitness,Activewear,75.32,41.18,91,2022-02-12 14:04:34
+89,VitaminC Mist 2024 Edition #089,Beauty & Personal Care,Skincare,16.41,7.17,348,2022-01-02 10:44:04
+90,StyleStraight Pro #090,Beauty & Personal Care,Grooming,22.24,13.15,136,2022-06-10 18:51:58
+91,NovaBook 2024 Edition #091,Electronics,Laptops,1466.19,1123.95,449,2022-04-29 16:46:12
+92,VibePro Standard #092,Electronics,Smartphones,702.95,594.78,405,2022-04-24 16:05:38
+93,WavePods Essential #093,Electronics,Audio & Headphones,108.55,66.93,443,2022-05-25 12:36:45
+94,StrideWatch Essential #094,Electronics,Wearables,313.88,206.99,184,2022-08-18 18:24:39
+95,ToastCraft Essential #095,Home & Kitchen,Kitchen Appliances,54.26,33.05,358,2022-11-05 16:43:42
+96,BakeTray Essential #096,Home & Kitchen,Cookware,110.97,58.77,239,2022-10-11 13:14:52
+97,AromaDiffuser Pro #097,Home & Kitchen,Home Decor,63.81,36.18,84,2022-12-31 15:48:38
+98,TailoredBlazer Lite #098,Fashion,Men's Apparel,101.31,56.34,92,2022-07-21 17:23:47
+99,FormalBlouse Studio #099,Fashion,Women's Apparel,155.17,71.05,225,2022-08-10 10:51:10
+100,CourtTrainer Essential #100,Fashion,Footwear,67.19,35.49,313,2022-01-17 15:21:26
+101,DrawerCabinet Standard #101,Office & Stationery,Office Furniture,210.84,137.31,142,2022-08-01 17:00:26
+102,QuickLabel Plus #102,Office & Stationery,Printers & Scanners,121.01,94.84,361,2022-03-09 13:13:42
+103,NotebookSet Essential #103,Office & Stationery,Desk Accessories,22.92,11.76,269,2022-10-10 17:51:21
+104,PullUpBar Standard #104,Sports & Fitness,Fitness Equipment,297.89,188.49,222,2022-11-07 13:38:59
+105,CycleHelmet Studio #105,Sports & Fitness,Outdoor Gear,88.17,57.75,285,2022-12-06 18:53:36
+106,GymHoodie Lite #106,Sports & Fitness,Activewear,86.4,49.71,393,2022-01-26 09:18:08
+107,NightRepair Studio #107,Beauty & Personal Care,Skincare,90.02,34.81,91,2022-12-17 14:13:50
+108,PrecisionTrimmer Essential #108,Beauty & Personal Care,Grooming,35.88,18.84,436,2022-10-14 10:49:55
+109,ByteCore Plus #109,Electronics,Laptops,1767.98,1300.89,148,2022-01-21 10:01:04
+110,AuraPhone Studio #110,Electronics,Smartphones,772.89,651.74,123,2022-05-29 14:30:03
+111,SoundMax Lite #111,Electronics,Audio & Headphones,117.93,76.33,269,2022-07-24 11:17:26
+112,FitBand 2024 Edition #112,Electronics,Wearables,199.16,124.75,422,2022-09-22 12:00:56
+113,RoastKing Standard #113,Home & Kitchen,Kitchen Appliances,78.98,57.54,320,2022-08-23 16:26:34
+114,IronSkillet Standard #114,Home & Kitchen,Cookware,72.26,44.52,331,2022-12-23 18:34:21
+115,NordicLamp Essential #115,Home & Kitchen,Home Decor,45.64,24.37,60,2022-09-30 11:49:15
+116,TrackHoodie Plus #116,Fashion,Men's Apparel,106.94,58.31,297,2022-12-05 15:06:43
+117,MaxiDress Essential #117,Fashion,Women's Apparel,131.45,80.5,203,2022-02-20 12:07:44
+118,CloudRunner Plus #118,Fashion,Footwear,84.45,54.68,312,2022-12-12 12:27:00
+119,ErgoChair Standard #119,Office & Stationery,Office Furniture,151.72,91.65,324,2022-04-02 16:45:16
+120,LaserJet Pro #120,Office & Stationery,Printers & Scanners,190.6,137.87,291,2022-01-04 11:08:39

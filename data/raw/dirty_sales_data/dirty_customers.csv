@@ -1,0 +1,154 @@
+customer_id,customer_name,email,phone,gender,city,state,region,registration_date
+1179,Aditya Sharma,aditya.sharma.1179@yahoo.com,+91-8465566189,Male,Chandigarh,Chandigarh,North,2025-10-11
+866,Vihaan Banerjee,vihaan.banerjee.866@company.in,+91-7324533608,Female,Bhopal,Madhya Pradesh,  north ,2025-05-09
+102,Manish Iyer,,+91-9845986009,Female,Pune,Maharashtra,West,2022-07-29
+440,Nikhil Deshmukh,nikhil.deshmukh.440@company.in,+91-7672968791,female,Mumbai,Maharashtra,West,2023-04-26
+59,  aarav  sharma ,sai.malhotra.59@proton.me,+91-8635437759,Female,Lucknow,Uttar Pradesh,North,2023-10-07
+1121,Suresh Mishra,suresh.mishra.1121@company.in,+91-9718551715,Male,,Maharashtra,West,2024-05-07
+324,Rahul Iyer,rahul.iyer.324@yahoo.com,+91-7581216795,Female,Bhubaneswar,Odisha,East,2025-08-21
+975,Saanvi Verma,invalid-email-without-at,+91-8822525929,Male,Chennai,Tamil Nadu,South,2024-08-17
+412,Neha Patel,neha.patel.412@proton.me,,Female,Mumbai,Maharashtra,West,2023-05-20
+856,Tanvi Gupta,tanvi.gupta.856@outlook.com,+91-9792562140,Female,Kochi,Kerala,South,2025-02-30
+821,Suresh Chatterjee,suresh.chatterjee.821@company.in,+91-8204949843,Female,Delhi,Delhi,SOUTH,2023-09-20
+45,Neha Banerjee,neha.banerjee.45@gmail.com,+91-8440349596,Male,Surat,Gujarat,West,15/08/2024
+50,Aarav Das,aarav.das.50@gmail.com,+91-7380911948,MALE ,Lucknow,Uttar Pradesh,North,2022-11-06
+850,Vikram Nair,vikram.nair.850@company.in,+91-9289591419,Male,Nagpur,Maharashtra,Central,2023-10-12
+241,Sai Khanna,sai.khanna.241@proton.me,+91-8530861946,Male,Ahmedabad,Gujarat,West,2023-05-08
+171,Meera Menon,,+91-8501686898,Male,Chennai,Tamil Nadu,South,2024-06-13
+524,Simran Rao,simran.rao.524@gmail.com,+91-8104621459,Female,Guwahati,Assam,East,2024-05-24
+766,Vivaan Kumar,vivaan.kumar.766@outlook.com,+91-9948693326,Male,Delhi,Delhi,North,2022-12-30
+839,PRIYA PATEL,kavya.bose.839@outlook.com,+91-7075719922,Female,Kochi,Kerala,South,2024-12-15
+424,Nikhil Agarwal,nikhil.agarwal.424@company.in,+91-7441940840,Male,Delhi,Delhi,North,2023-05-14
+381,Vikram Chatterjee,vikram.chatterjee.381@outlook.com,+91-9756118390,Female,Patna,Bihar,west  ,2024-05-05
+610,Rahul Khanna,rahul.khanna.610@proton.me,+91-8597813245,Male,Kochi,Kerala,South,2023-06-11
+677,Meera Ghosh,meera.ghosh.677@yahoo.com,+91-8909528341,Male,,Madhya Pradesh,Central,2024-10-20
+345,Priya Nair,priya.nair.345@company.in,+91-9094224096,Male,Ahmedabad,Gujarat,West,2023-01-27
+110,Swati Chatterjee,swati.chatterjee.110@yahoo.com,+91-8462043564,Non-Binary,Bhopal,Madhya Pradesh,Central,2023-03-28
+278,Aadhya Bose,aadhya.bose.278@proton.me,+91-8702189374,Other,Kolkata,West Bengal,East,2026-02-23
+678,Simran Iyer,simran.iyer.678@gmail.com,+91-8319485134,Male,Kolkata,West Bengal,East,2023-12-01
+571,Deepak Bose,deepak.bose.571@outlook.com,+91-9565125839,Female,Chennai,Tamil Nadu,South,2023-12-31
+359,Vikram Singh,vikram.singh.359@gmail.com,+91-7250477514,Female,Kolkata,West Bengal,East,2024-10-14
+599,Karan Gupta,karan.gupta.599@proton.me,+91-8162297068,Female,Raipur,Chhattisgarh,Central,2025-06-14
+391,Pooja Nair,pooja.nair.391@outlook.com,+91-8699540074,Male,Mumbai,Maharashtra,West,2024-01-15
+894,Saanvi Bhat,saanvi.bhat.894@proton.me,+91-8648258684,Male,Jaipur,Rajasthan,North,2026-02-27
+693,Deepak Kapoor,deepak.kapoor.693@company.in,+91-8384820528,Female,Bengaluru,Karnataka,South,2023-09-01
+728,Priya Pillai,priya.pillai.728@company.in,,Female,Jaipur,Rajasthan,North,2024-08-28
+363,Varun Das,varun.das.363@outlook.com,+91-7470838907,Female,Lucknow,Uttar Pradesh,North,2023-09-30
+597,Sneha Iyer,sneha.iyer.597@outlook.com,+91-9646211088,Female,Pune,Maharashtra,West,2025-10-09
+428,Komal Rao,komal.rao.428@proton.me,+91-9566778675,Male,Surat,Gujarat,West,2023-02-24
+71,Riya Mishra,riya.mishra.71@proton.me,+91-8150629036,Non-Binary,Chandigarh,Chandigarh,North,2023-02-26
+322,Simran Bose,simran.bose.322@outlook.com,+91-7480045356,Female,Kolkata,West Bengal,East,2023-12-28
+653,Deepak Mishra,deepak.mishra.653@gmail.com,+91-9508236391,Female,Mumbai,Maharashtra,West,2023-07-31
+1066,Reyansh Sen,reyansh.sen.1066@company.in,+91-7626968540,Male,Raipur,Chhattisgarh,Central,2025-03-08
+108,Komal Malhotra,komal.malhotra.108@yahoo.com,+91-8082920469,Female,Bengaluru,Karnataka,South,2024-04-12
+1109,Ananya Gupta,ananya.gupta.1109@outlook.com,+91-9206449403,Female,Raipur,Chhattisgarh,Central,2023-07-01
+356,Divya Malhotra,divya.malhotra.356@company.in,+91-7207971902,Female,Bhubaneswar,Odisha,East,2022-12-24
+951,Diya Banerjee,,+91-8151221343,Female,Bhubaneswar,Odisha,East,2025-07-13
+343,Swati Kulkarni,swati.kulkarni.343@company.in,+91-9350740475,Male,Ahmedabad,Gujarat,West,2024-02-12
+355,Vikram Singh,vikram.singh.355@gmail.com,+91-7415182433,Male,Kochi,Kerala,South,2025-05-26
+24,Diya Bhat,diya.bhat.24@yahoo.com,+91-7461177386,Female,Surat,Gujarat,West,2025-03-25
+44,Meera Khanna,meera.khanna.44@yahoo.com,+91-8130844857,Male,Chennai,Tamil Nadu,South,2023-01-05
+244,Vikram Menon,vikram.menon.244@gmail.com,+91-7743980192,Male,Bhubaneswar,Odisha,East,2023-12-12
+738,Priya Mehta,priya.mehta.738@outlook.com,+91-7709877061,Female,Chennai,Tamil Nadu,South,2026-06-03
+1136,Priya Banerjee,priya.banerjee.1136@yahoo.com,+91-8916373148,Female,Chennai,Tamil Nadu,South,2023-12-16
+368,Kavya Reddy,kavya.reddy.368@yahoo.com,+91-8737019513,Male,Mumbai,Maharashtra,West,2024-12-03
+164,Vihaan Bhat,vihaan.bhat.164@company.in,+91-7923771563,Male,Delhi,Delhi,North,2025-02-22
+1116,Vivaan Nair,vivaan.nair.1116@outlook.com,+91-8329441620,Male,Jaipur,Rajasthan,North,2024-01-15
+333,Sai Banerjee,sai.banerjee.333@proton.me,+91-8874179931,Female,Pune,Maharashtra,West,2023-04-08
+989,Priya Sharma,priya.sharma.989@yahoo.com,+91-7511147437,Male,Chennai,Tamil Nadu,South,2024-07-09
+1173,Neha Agarwal,neha.agarwal.1173@yahoo.com,+91-9218487273,Male,Bengaluru,Karnataka,South,2022-06-25
+1002,Suresh Kulkarni,suresh.kulkarni.1002@gmail.com,+91-7271993241,Female,Kochi,Kerala,South,2024-11-03
+378,Nikhil Agarwal,nikhil.agarwal.378@outlook.com,+91-7300397329,Female,Kochi,Kerala,South,2023-07-07
+310,Vivaan Rao,vivaan.rao.310@proton.me,+91-7944839111,Female,Lucknow,Uttar Pradesh,North,2024-10-12
+156,Gaurav Kapoor,gaurav.kapoor.156@company.in,+91-9766348203,Male,,Maharashtra,West,2023-07-29
+211,Vihaan Chatterjee,vihaan.chatterjee.211@yahoo.com,+91-9732248112,Female,Pune,Maharashtra,West,2024-05-10
+87,Sai Mehta,sai.mehta.87@proton.me,+91-9540761364,Male,Pune,Maharashtra,West,2024-03-05
+169,Varun Mishra,varun.mishra.169@yahoo.com,+91-9079392552,Male,Chennai,Tamil Nadu,South,2024-02-09
+995,Amit Mehta,amit.mehta.995@yahoo.com,+91-9094564674,Female,Bhopal,Madhya Pradesh,Central,2024-06-10
+52,Amit Patel,amit.patel.52@gmail.com,+91-7049190904,Male,Delhi,Delhi,North,2023-04-09
+439,Vivaan Ghosh,vivaan.ghosh.439@yahoo.com,+91-8966459848,Male,Pune,Maharashtra,West,2024-02-02
+550,Saanvi Verma,saanvi.verma.550@proton.me,+91-9355067557,Male,Kochi,Kerala,South,2024-06-29
+491,Aarav Banerjee,aarav.banerjee.491@yahoo.com,+91-7130544651,Female,Pune,Maharashtra,West,2023-07-07
+426,Rohan Chatterjee,rohan.chatterjee.426@company.in,+91-8736563315,Female,Ahmedabad,Gujarat,West,2024-01-15
+136,Karan Ghosh,karan.ghosh.136@proton.me,+91-7094848467,Female,Delhi,Delhi,North,2023-08-28
+1192,Aarav Tiwari,aarav.tiwari.1192@company.in,+91-7130245242,Female,Hyderabad,Telangana,South,2024-08-12
+55,Vihaan Banerjee,vihaan.banerjee.55@yahoo.com,+91-9197161496,Male,Pune,Maharashtra,West,2024-03-12
+79,Komal Ghosh,komal.ghosh.79@gmail.com,+91-7879421169,Female,Patna,Bihar,East,2024-06-29
+431,Shruti Pillai,shruti.pillai.431@proton.me,+91-7923310821,Female,Indore,Madhya Pradesh,Central,2026-03-28
+185,Sneha Gupta,sneha.gupta.185@company.in,+91-9370749611,Non-Binary,Ahmedabad,Gujarat,West,2023-03-01
+57,Tanvi Pillai,tanvi.pillai.57@outlook.com,+91-9893270741,Female,Kochi,Kerala,South,2025-06-04
+943,Aditya Menon,aditya.menon.943@company.in,+91-9964412594,Female,Chandigarh,Chandigarh,North,2023-02-13
+851,Sneha Singh,sneha.singh.851@yahoo.com,+91-9840523640,Other,Chandigarh,Chandigarh,North,2023-09-17
+1164,Sneha Joshi,sneha.joshi.1164@outlook.com,+91-8318226910,Female,Chandigarh,Chandigarh,North,2024-06-16
+219,Swati Tiwari,swati.tiwari.219@gmail.com,+91-7422972667,Female,Indore,Madhya Pradesh,Central,2024-10-09
+845,Diya Tiwari,diya.tiwari.845@proton.me,+91-8641690005,Other,Jaipur,Rajasthan,North,2024-04-14
+114,Kavya Tiwari,kavya.tiwari.114@outlook.com,+91-9914073022,Male,Patna,Bihar,East,2022-12-25
+549,Vihaan Joshi,vihaan.joshi.549@proton.me,+91-8612377788,Female,Pune,Maharashtra,West,2023-11-27
+1019,Meera Reddy,meera.reddy.1019@yahoo.com,+91-8901994065,Non-Binary,Delhi,Delhi,North,2025-10-19
+1073,Manish Das,manish.das.1073@proton.me,+91-8908839564,Female,Kochi,Kerala,South,2024-03-01
+175,Harsh Iyer,harsh.iyer.175@proton.me,+91-9412489287,Non-Binary,Lucknow,Uttar Pradesh,North,2023-11-21
+1023,Pooja Gupta,pooja.gupta.1023@proton.me,+91-8602159609,Male,Raipur,Chhattisgarh,Central,2023-10-18
+616,Suresh Bhat,suresh.bhat.616@outlook.com,+91-8009195286,Female,Pune,Maharashtra,West,2024-10-27
+514,Rohan Kumar,rohan.kumar.514@yahoo.com,+91-7039568037,Female,Bengaluru,Karnataka,South,2026-03-30
+462,Reyansh Tiwari,reyansh.tiwari.462@yahoo.com,+91-7080619510,Female,Lucknow,Uttar Pradesh,North,2023-06-05
+287,Sneha Gupta,sneha.gupta.287@proton.me,+91-8845737964,Other,Delhi,Delhi,North,2024-04-05
+382,Varun Pillai,varun.pillai.382@outlook.com,+91-9303048573,Male,Indore,Madhya Pradesh,Central,2023-05-07
+1008,Tanvi Kumar,tanvi.kumar.1008@outlook.com,+91-8063630284,Male,Chennai,Tamil Nadu,South,2024-05-14
+671,Gaurav Reddy,gaurav.reddy.671@outlook.com,+91-7417973675,Male,Lucknow,Uttar Pradesh,North,2023-10-28
+535,Priya Joshi,priya.joshi.535@outlook.com,+91-8648454766,Female,Delhi,Delhi,North,2023-10-14
+910,Deepak Agarwal,deepak.agarwal.910@proton.me,+91-9375436585,Male,Chennai,Tamil Nadu,South,2025-08-29
+293,Aarav Sen,aarav.sen.293@yahoo.com,+91-7232385007,Female,Bhopal,Madhya Pradesh,Central,2024-11-29
+124,Swati Malhotra,swati.malhotra.124@yahoo.com,+91-8045452118,Female,Kochi,Kerala,South,2024-01-05
+583,Aditya Singh,aditya.singh.583@gmail.com,+91-8200178300,Male,Jaipur,Rajasthan,North,2023-04-17
+141,Amit Verma,amit.verma.141@gmail.com,+91-8619730110,Male,Kolkata,West Bengal,East,2024-12-18
+736,Neha Kulkarni,neha.kulkarni.736@outlook.com,+91-7080512627,Male,Pune,Maharashtra,West,2026-01-13
+82,Tanvi Reddy,tanvi.reddy.82@company.in,+91-8213097899,Male,Hyderabad,Telangana,South,2024-04-08
+882,Deepak Kulkarni,deepak.kulkarni.882@gmail.com,+91-7031466907,Male,Guwahati,Assam,East,2024-05-01
+740,Sai Kumar,sai.kumar.740@gmail.com,+91-7336210572,Male,Kochi,Kerala,South,2023-02-08
+1102,Siddharth Joshi,siddharth.joshi.1102@yahoo.com,+91-8327838112,Female,Chennai,Tamil Nadu,South,2022-08-26
+909,Aadhya Sharma,aadhya.sharma.909@company.in,+91-8713670300,Male,Bengaluru,Karnataka,South,2025-10-20
+1167,Tanvi Bhat,tanvi.bhat.1167@outlook.com,+91-9532480582,Male,Ahmedabad,Gujarat,West,2023-11-06
+937,Aadhya Reddy,aadhya.reddy.937@yahoo.com,+91-9265462911,Male,Indore,Madhya Pradesh,Central,2025-10-20
+372,Riya Pillai,riya.pillai.372@gmail.com,+91-8356071932,Female,Bengaluru,Karnataka,South,2025-12-07
+890,Siddharth Bose,siddharth.bose.890@proton.me,+91-9994822328,Male,Mumbai,Maharashtra,West,2026-07-13
+157,Vivaan Ghosh,vivaan.ghosh.157@yahoo.com,+91-7361357680,Female,Bengaluru,Karnataka,South,2025-04-11
+992,Krishna Tiwari,krishna.tiwari.992@proton.me,+91-8556228906,Female,Pune,Maharashtra,West,2023-08-27
+622,Ishaan Iyer,ishaan.iyer.622@company.in,+91-9703277262,Female,Kolkata,West Bengal,East,2025-08-08
+1038,Sai Patel,sai.patel.1038@yahoo.com,+91-7360240198,Male,Hyderabad,Telangana,South,2023-09-13
+245,Manish Bose,manish.bose.245@company.in,+91-9516555957,Male,Guwahati,Assam,East,2026-02-08
+159,Nisha Deshmukh,nisha.deshmukh.159@proton.me,+91-9826177365,Female,Pune,Maharashtra,West,2024-03-12
+746,Suresh Chopra,suresh.chopra.746@proton.me,+91-7795145127,Female,Kolkata,West Bengal,East,2025-02-21
+193,Aarav Joshi,aarav.joshi.193@gmail.com,+91-8521592754,Male,Lucknow,Uttar Pradesh,North,2025-02-14
+534,Meera Chatterjee,meera.chatterjee.534@gmail.com,+91-7694320159,Male,Mumbai,Maharashtra,West,2023-02-01
+904,Swati Bose,swati.bose.904@proton.me,+91-9244680623,Female,Kolkata,West Bengal,East,2023-07-04
+1004,Nikhil Mehta,nikhil.mehta.1004@outlook.com,+91-9143428217,Male,Lucknow,Uttar Pradesh,North,2026-07-08
+1070,Sneha Menon,sneha.menon.1070@yahoo.com,+91-7950858264,Female,Hyderabad,Telangana,South,2023-02-27
+414,Amit Bose,amit.bose.414@company.in,+91-9654281617,Male,Surat,Gujarat,West,2023-04-17
+1187,Amit Singh,amit.singh.1187@gmail.com,+91-9535472723,Other,Hyderabad,Telangana,South,2024-08-31
+328,Vikram Gupta,vikram.gupta.328@gmail.com,+91-8604745918,Female,Bhubaneswar,Odisha,East,2022-06-16
+129,Manish Sen,manish.sen.129@proton.me,+91-8491840195,Male,Jaipur,Rajasthan,North,2025-04-21
+695,Kavya Kulkarni,kavya.kulkarni.695@company.in,+91-8560525343,Male,Bhopal,Madhya Pradesh,Central,2025-06-15
+631,Nikhil Nair,nikhil.nair.631@gmail.com,+91-7351537362,Male,Bhopal,Madhya Pradesh,Central,2023-04-03
+275,Gaurav Singh,gaurav.singh.275@outlook.com,+91-9253995703,Female,Mumbai,Maharashtra,West,2025-07-20
+1148,Saanvi Menon,saanvi.menon.1148@outlook.com,+91-9650780329,Female,Ahmedabad,Gujarat,West,2022-10-29
+309,Aditya Kumar,aditya.kumar.309@outlook.com,+91-8661417381,Male,Bengaluru,Karnataka,South,2022-12-13
+234,Priya Bose,priya.bose.234@outlook.com,+91-8342891388,Male,Guwahati,Assam,East,2023-12-28
+1048,Simran Singh,simran.singh.1048@yahoo.com,+91-9964064682,Female,Ahmedabad,Gujarat,West,2025-06-23
+623,Riya Kumar,riya.kumar.623@proton.me,+91-9241634837,Female,Raipur,Chhattisgarh,Central,2022-12-03
+644,Nisha Sen,nisha.sen.644@gmail.com,+91-7390036830,Non-Binary,Bengaluru,Karnataka,South,2024-07-02
+479,Komal Kulkarni,komal.kulkarni.479@yahoo.com,+91-7731495907,Female,Mumbai,Maharashtra,West,2024-10-01
+472,Aadhya Tiwari,aadhya.tiwari.472@company.in,+91-9536340770,Female,Kochi,Kerala,South,2025-05-03
+926,Shruti Rao,shruti.rao.926@yahoo.com,+91-7352146542,Male,Bengaluru,Karnataka,South,2022-10-26
+1098,Swati Das,swati.das.1098@company.in,+91-7852442353,Male,Ahmedabad,Gujarat,West,2024-08-13
+627,Varun Malhotra,varun.malhotra.627@company.in,+91-7843711342,Female,Ahmedabad,Gujarat,West,2022-09-01
+395,Shruti Ghosh,shruti.ghosh.395@yahoo.com,+91-9647875671,Female,Delhi,Delhi,North,2025-04-27
+637,Shruti Singh,shruti.singh.637@outlook.com,+91-9019479354,Male,Mumbai,Maharashtra,West,2024-04-09
+768,Pooja Verma,pooja.verma.768@gmail.com,+91-7583253914,Female,Delhi,Delhi,North,2023-07-29
+533,Rahul Das,rahul.das.533@outlook.com,+91-7449151984,Female,Hyderabad,Telangana,South,2024-11-16
+718,Arjun Joshi,arjun.joshi.718@outlook.com,+91-7627946676,Female,Jaipur,Rajasthan,North,2024-08-19
+667,Meera Deshmukh,meera.deshmukh.667@yahoo.com,+91-9752751543,Female,Ahmedabad,Gujarat,West,2025-08-02
+598,Harsh Mishra,harsh.mishra.598@outlook.com,+91-7962128619,Male,Mumbai,Maharashtra,West,2024-07-16
+482,Riya Khanna,riya.khanna.482@proton.me,+91-7590781462,Female,Chandigarh,Chandigarh,North,2023-03-25
+1179,Aditya Sharma,aditya.sharma.1179@yahoo.com,+91-8465566189,Male,Chandigarh,Chandigarh,North,2025-10-11
+241,Sai Khanna,sai.khanna.241@proton.me,+91-8530861946,Male,Ahmedabad,Gujarat,West,2023-05-08
+278,Aadhya Bose,aadhya.bose.278@proton.me,+91-8702189374,Other,Kolkata,West Bengal,East,2026-02-23

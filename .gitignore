@@ -1,0 +1,66 @@
+# Environment & Secrets
+.env
+.env.local
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Generated Data Outputs & Logs (keep raw datasets and .gitkeep)
+data/processed/*.csv
+data/processed/*.parquet
+data/exports/*.csv
+data/exports/*.pdf
+data/exports/*.xlsx
+!data/processed/.gitkeep
+!data/exports/.gitkeep
+*.log
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated analytics outputs
+data/exports/charts/
+data/exports/reports/
+data/processed/

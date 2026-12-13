@@ -1,0 +1,48 @@
+product_id,product_name,category,sub_category,unit_price,cost_price,stock_quantity,created_at
+45,PleatedSkirt Plus #045,Fashion,Women's Apparel,47.44,22.81,220,2022-09-05 11:25:53
+48,DocuScan Standard #048,Office & Stationery,Printers & Scanners,-49.99,258.2,28,2022-03-16 12:56:25
+5,ChefBlend Lite #005,Home & Kitchen,Kitchen Appliances,52.3,31.87,282,2022-06-03 16:38:03
+56,Pulse5G Plus #056,Electronics,Smartphones,786.12,-12.5,312,2022-08-22 10:23:20
+27,WrapDress 2024 Edition #027,Fashion,Women's Apparel,58.02,29.99,126,2022-01-05 16:40:24
+65,MeshTaskChair 2024 Edition #065,Office & Stationery,Office Furniture,517.06,324.46,-15,2022-12-27 13:57:59
+74,SmartEdge Standard #074, electronics ,Smartphones,644.08,513.6,345,2022-08-11 10:19:13
+11,ErgoChair Standard #011,Office & Stationery,Office Furniture,458.65,280.92,102,2022-12-31 15:28:18
+41,   ,Home & Kitchen,Kitchen Appliances,367.32,233.47,203,2022-02-10 10:05:40
+108,PrecisionTrimmer Essential #108,Beauty & Personal Care,Grooming,0.0,18.84,436,2022-10-14 10:49:55
+19,AeroLap Plus #019,Electronics,Laptops,1737.61,1371.81,412,2022-01-21 12:02:24
+63,CottonTunic Standard #063,Fashion,Women's Apparel,106.78,58.93,76,2022-03-24 12:01:12
+12,LaserJet Lite #012,Office & Stationery,Printers & Scanners,277.23,226.56,131,2022-03-01 10:17:58
+37,ZenStation Lite #037,Electronics,Laptops,1232.65,919.65,355,2022-03-22 10:37:40
+90,StyleStraight Pro #090,Beauty & Personal Care,Grooming,22.24,,136,2022-06-10 18:51:58
+92,VibePro Standard #092,Electronics,Smartphones,702.95,594.78,405,2022-04-24 16:05:38
+110,AuraPhone Studio #110,Electronics,Smartphones,772.89,651.74,123,2022-05-29 14:30:03
+1,ProBook Studio #001,HOME & KITCHEN,Laptops,1565.26,1233.1,110,2022-01-10 13:58:49
+89,VitaminC Mist 2024 Edition #089,Beauty & Personal Care,Skincare,16.41,7.17,348,2022-01-02 10:44:04
+105,CycleHelmet Studio #105,Sports & Fitness,Outdoor Gear,88.17,57.75,285,2022-12-06 18:53:36
+66,PrintPro Plus #066,Office & Stationery,Printers & Scanners,188.26,152.93,312,2022-04-27 17:33:04
+46,TrailBoot Studio #046,Fashion,Footwear,123.07,73.47,381,2022-02-24 14:33:49
+32,YogaMat Plus #032,Sports & Fitness,Fitness Equipment,121.16,77.42,291,2022-04-15 18:30:03
+71,ClayCleanser Plus #071,Beauty & Personal Care,Skincare,54.83,21.2,154,2022-04-30 11:39:12
+43,CeramicVase Pro #043,Home & Kitchen,Home Decor,41.99,23.11,326,2022-03-03 15:53:56
+13,DeskMat 2024 Edition #013,Office & Stationery,Desk Accessories,34.61,13.39,240,2022-12-30 13:42:53
+16,DryFitTee Lite #016,Sports & Fitness,Activewear,30.03,13.78,226,2022-06-03 13:15:30
+115,NordicLamp Essential #115,Home & Kitchen,Home Decor,45.64,24.37,60,2022-09-30 11:49:15
+77,NutriMix 2024 Edition #077,Home & Kitchen,Kitchen Appliances,110.64,67.79,59,2022-11-17 11:55:41
+98,TailoredBlazer Lite #098,Fashion,Men's Apparel,101.31,56.34,92,2022-07-21 17:23:47
+25,LinenCurtain 2024 Edition #025,Home & Kitchen,Home Decor,22.27,10.67,302,2022-09-30 11:30:31
+79,VelvetCushion Standard #079,Home & Kitchen,Home Decor,33.59,17.95,341,2022-09-03 13:59:17
+23,BrewMaster Pro #023,Home & Kitchen,Kitchen Appliances,169.65,104.36,100,2022-11-06 14:16:15
+97,AromaDiffuser Pro #097,Home & Kitchen,Home Decor,63.81,36.18,84,2022-12-31 15:48:38
+57,EchoStudio Essential #057,Electronics,Audio & Headphones,53.02,29.4,264,2022-06-20 15:09:47
+111,SoundMax Lite #111,Electronics,Audio & Headphones,117.93,76.33,269,2022-07-24 11:17:26
+31,LaptopStand Essential #031,Office & Stationery,Desk Accessories,21.39,12.11,291,2022-04-14 18:56:05
+54,ElectricBrush Pro #054,Beauty & Personal Care,Grooming,49.9,30.2,198,2022-03-23 16:45:59
+119,ErgoChair Standard #119,Office & Stationery,Office Furniture,151.72,91.65,324,2022-04-02 16:45:16
+10,CloudRunner Essential #010,Fashion,Footwear,110.89,62.81,81,2022-01-06 11:05:57
+34,CompressTight Plus #034,Sports & Fitness,Activewear,79.44,36.64,317,2022-03-08 12:39:33
+26,SlimChino Lite #026,Fashion,Men's Apparel,69.22,41.81,390,2022-04-26 13:40:46
+70,TrainingJacket 2024 Edition #070,Sports & Fitness,Activewear,90.75,38.49,377,2022-07-22 15:22:06
+29,StandingDesk Lite #029,Office & Stationery,Office Furniture,186.6,107.6,203,2022-03-07 18:44:29
+99,FormalBlouse Studio #099,Fashion,Women's Apparel,155.17,71.05,225,2022-08-10 10:51:10
+45,PleatedSkirt Plus #045,Fashion,Women's Apparel,47.44,22.81,220,2022-09-05 11:25:53
+5,ChefBlend Lite #005,Home & Kitchen,Kitchen Appliances,52.3,31.87,282,2022-06-03 16:38:03
